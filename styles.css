@@ -1,0 +1,26 @@
+body {background-color:palegoldenrod;}
+
+#container{width:900px;
+           margin:auto;}
+
+h1 {background-color: #86baa1;
+     color:#a0e8af}
+
+     h3 {background-color: #86baa1;
+          color:#a0e8af}
+
+/* a unvisited link */
+a:visited {
+    color:goldenrod;
+}
+
+/* mouse over link */
+a:hover {
+    color:#3ab795;
+}
+
+/* selected link */
+a:active {
+    color:#a5be00;
+}
+

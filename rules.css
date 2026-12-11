@@ -1,0 +1,44 @@
+@font-face {
+    font-family:delius-swash-caps ;
+    src: url(fonts/delius-swash-caps.zip);
+}
+
+@font-face {
+    font-family:delius-swash-caps;
+    src: url(fonts/delius-swash-caps.zip);
+}
+
+html {font-size:62.5%;}
+
+h1,h2,h3  {color:#F2865E;
+          background-color:beige;
+          font-family:deius-swash-caps;
+          
+          font-weight:900;}
+
+
+ h1 {font-size:4em;} 
+ h2 {font-size:3em;}       
+
+body {background-color: #B6D5D9;}
+
+ul {font-size:1.5em}
+
+li {font-size:2rem}
+
+.bodyindia {background-color:#D94436}
+
+a:visited {color:#367fd9;}
+
+a:hover {background-color:#D94436}
+
+
+
+p {font-family:delius-swash-caps;
+}
+.small {font-size:10px}
+
+#container {width:800px;
+          background-color:white;
+          margin:auto;
+          padding:10px;}
